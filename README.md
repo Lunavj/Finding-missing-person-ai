@@ -1,253 +1,143 @@
-# Missing Person Identification System
+<div align="center">
 
-![Issues](https://img.shields.io/github/issues/gaganmanku96/Finding-missing-person-using-AI) ![Stars](https://img.shields.io/github/stars/gaganmanku96/Finding-missing-person-using-AI?style=social)
-![CodeRabbit Reviews](https://img.shields.io/coderabbit/prs/github/gaganmanku96/Finding-missing-person-using-AI?utm_source=oss&utm_medium=github&utm_campaign=gaganmanku96%2FFinding-missing-person-using-AI&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:A855F7&height=220&section=header&text=Luna&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CSE%20Student%20|%20Aspiring%20Software%20Developer&descAlignY=55&descSize=20" width="100%"/>
 
-![Streamlit](https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-000000?style=for-the-badge&logo=mediapipe&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+intelligent+systems+with+AI;Turning+ideas+into+working+software" alt="Typing SVG" />
 
-> [![LinkedIn](https://i.stack.imgur.com/gVE0j.png) Endorse on LinkedIn](https://www.linkedin.com/in/gaganmanku96/) if this project was helpful.
+<br/>
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=Luna&color=a855f7&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/Luna?color=a855f7&style=flat-square&label=FOLLOWERS)
 
-> **Disclaimer**
->
-> All images of individuals appearing in the screenshots and used as sample data in this project were sourced from the internet solely for the purpose of demonstrating the facial recognition pipeline in a non-commercial, educational context. These images are the property of their respective owners. No claim of ownership is made. If you are the rights holder of any image and wish it to be removed, please open an issue and it will be taken down promptly.
->
-> This project does not store, distribute, or commercialise any personal images. The face data derived from sample images (landmark vectors) is used only locally for matching demonstration and is not shared with any third party.
+</div>
 
 ---
 
-## Table of Contents
+<div align="center">
 
-- [The Problem](#the-problem)
-- [A Case, Start to Finish](#a-case-start-to-finish)
-- [How It Works](#how-it-works)
-- [Features](#features)
-- [Getting Started](#getting-started)
-- [Configuring Login Credentials](#configuring-login-credentials)
-- [Seeding Demo Data](#seeding-demo-data)
-- [Tech Stack](#tech-stack)
-- [FAQ](#faq)
+## 🔗 Connect With Me
 
----
+<table>
+<tr>
+<td align="center"><a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="55" height="55" alt="LinkedIn"/></a></td>
+<td align="center"><a href="https://github.com/Luna" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="55" height="55" alt="GitHub"/></a></td>
+<td align="center"><a href="mailto:lunavj2002@gmail.com" target="_blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="55" height="55" alt="Email"/></a></td>
+<td align="center"><a href="https://instagram.com/YOUR-INSTAGRAM" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/instagram/instagram-original.svg" width="55" height="55" alt="Instagram"/></a></td>
+<td align="center"><a href="https://discord.com/users/YOUR-DISCORD-ID" target="_blank"><img src="https://cdn.simpleicons.org/discord/5865F2" width="55" height="55" alt="Discord"/></a></td>
+<td align="center"><a href="https://your-portfolio-link.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="55" height="55" alt="Portfolio"/></a></td>
+<td align="center"><a href="https://kaggle.com/YOUR-KAGGLE" target="_blank"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="55" height="55" alt="Kaggle"/></a></td>
+<td align="center"><a href="https://your-resume-link.com" target="_blank"><img src="https://cdn.simpleicons.org/googledocs/4285F4" width="55" height="55" alt="Resume"/></a></td>
+</tr>
+</table>
 
-## The Problem
-
-Hundreds of people — mostly children — go missing every day in India. When a sighting is reported, officers have to manually compare photos, sift through paperwork, and coordinate across stations. By the time a match is confirmed, the trail has often gone cold.
-
----
-
-## A Case, Start to Finish
-
-**Step 1 — Family files a report. Officer registers the case.**
-
-A family in Haridwar reports their child missing. An officer opens the portal, uploads a photo, and the AI immediately detects the face and extracts a 468-point mesh — no manual tagging needed.
-
-<img src="./assets/screenshots/register_new_case.png" alt="Register New Case — face detected with bounding box" width="700"/>
+</div>
 
 ---
 
-**Step 2 — The dashboard tracks every open case.**
+<div align="center">
 
-The officer's home screen shows live counts of found and not-found cases, and a map that plots where cases are concentrated across India.
+## 🛠️ Tech Stack
 
-<img src="./assets/screenshots/homepage.png" alt="Officer dashboard with case counts and India map" width="700"/>
+### GenAI / LLMs
+<table>
+<tr>
+<td align="center"><img src="https://cdn.simpleicons.org/groq/F55036" width="55" height="55" alt="Groq"/></td>
+</tr>
+</table>
+
+### Languages
+<table>
+<tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55" height="55" alt="Java"/></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55" height="55" alt="Python"/></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="55" height="55" alt="C#"/></td>
+</tr>
+</table>
+
+### Web & App Dev
+<table>
+<tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="55" height="55" alt="Flask"/></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="55" height="55" alt="TailwindCSS"/></td>
+</tr>
+</table>
+
+### Cloud & Infra
+<table>
+<tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="55" height="55" alt="AWS"/></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker"/></td>
+</tr>
+</table>
+
+### Databases
+<table>
+<tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/></td>
+</tr>
+</table>
+
+### Dev Tools
+<table>
+<tr>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="55" height="55" alt="VS Code"/></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git"/></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="55" height="55" alt="GitHub"/></td>
+</tr>
+</table>
+
+</div>
 
 ---
 
-**Step 3 — A member of the public submits a sighting.**
+<div align="center">
 
-Someone recognises the person and submits a photo through the public portal (no login required). The same face mesh is extracted and stored.
+## 📊 GitHub Analytics
 
-When an admin clicks **Match Cases**, the KNN model compares all sightings against all open cases. If a face is close enough, the case is automatically flipped to **Found** and the complainant is notified by email.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Luna&show_icons=true&theme=tokyonight&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=c9d1d9&bg_color=0d1117"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luna&layout=compact&theme=tokyonight&hide_border=true&title_color=A78BFA&text_color=c9d1d9&bg_color=0d1117"/>
 
-<img src="./assets/screenshots/view_cases.png" alt="View cases — Found status with sighting location and submitter details" width="700"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Luna&theme=tokyonight&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&background=0d1117"/>
 
----
-
-**Step 4 — The city map tells the bigger picture.**
-
-Admins can see which cities have the most unresolved cases and track resolution rates over time.
-
-<img src="./assets/screenshots/cases_by_city.png" alt="Cases by city — India map with city summary table" width="700"/>
+</div>
 
 ---
 
-## How It Works
+<div align="center">
 
-1. **Officer registers a case** → uploads a photo → AI extracts a 468-point face mesh
-2. **Public submits a sighting** → uploads a photo or video → same extraction
-3. **Admin clicks Refresh** → KNN matches faces across both datasets → email sent to complainant on match
+## 📈 Contribution Activity
 
-No manual photo comparison. No paperwork pile-up.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Luna&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=A78BFA&point=ffffff" width="100%"/>
 
----
-
-## Features
-
-| Feature | Details |
-|---|---|
-| Face detection | MediaPipe Face Landmarker — highlights detected faces, handles multiple people in frame |
-| AI matching | KNN on 1,404-dimensional face vectors; shows confidence % |
-| Video sightings | Upload a video — unique faces extracted automatically per frame |
-| Live map | Dashboard map showing case density by city across India |
-| Email alerts | Auto-notifies complainant email when a match is confirmed |
-| Role-based access | Admins can match, edit, delete; Officers can register and view |
-| Public portal | Separate mobile-friendly submission page, no login needed |
+</div>
 
 ---
 
-## Getting Started
+<div align="center">
 
-```bash
-git clone https://github.com/gaganmanku96/Finding-missing-person-using-AI.git
-cd Finding-missing-person-using-AI
-pip install -r requirements.txt
+## 💭 Quote
+
+*"Code is the closest thing we have to magic — write it thoughtfully."*
+
+</div>
+
+---
+
+<div align="center">
+
+```
+██████╗ ██╗   ██╗██╗██╗     ██████╗ ██╗███╗   ██╗ ██████╗ 
+██╔══██╗██║   ██║██║██║     ██╔══██╗██║████╗  ██║██╔════╝ 
+██████╔╝██║   ██║██║██║     ██║  ██║██║██╔██╗ ██║██║  ███╗
+██╔══██╗██║   ██║██║██║     ██║  ██║██║██║╚██╗██║██║   ██║
+██████╔╝╚██████╔╝██║███████╗██████╔╝██║██║ ╚████║╚██████╔╝
+╚═════╝  ╚═════╝ ╚═╝╚══════╝╚═════╝ ╚═╝╚═╝  ╚═══╝ ╚═════╝ 
 ```
 
-Run the officer/admin portal:
-```bash
-streamlit run Home.py
-```
+**"Great things are built one commit at a time."**
 
-Run the public submission portal:
-```bash
-streamlit run mobile_app.py
-```
-
-The SQLite database and face landmarker model (~30 MB, auto-downloaded on first use) are created automatically.
-
-### Optional: Email notifications
-
-Set these environment variables to enable email alerts on match:
-```
-SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD
-```
-The complainant's email entered during case registration is used as the recipient.
+</div>
 
 ---
 
-## Configuring Login Credentials
-
-Credentials are stored in `login_config.yml`. To add or change a user:
-
-**1. Generate a bcrypt password hash:**
-```python
-import bcrypt
-print(bcrypt.hashpw(b"your_password", bcrypt.gensalt()).decode())
-```
-
-**2. Edit `login_config.yml`:**
-```yaml
-credentials:
-  usernames:
-    your_username:               # used as the login username
-      name: Your Display Name
-      email: you@example.com
-      city: Delhi
-      area: Sector 1
-      role: Admin                # Admin or Officer
-      password: '$2b$12$...'     # paste the hash from step 1
-```
-
-**Roles:**
-| Role | Permissions |
-|---|---|
-| Admin | Register cases, view all cases, trigger matching, edit/delete cases |
-| Officer | Register cases, view own cases |
-
-> `login_config.yml` is git-ignored by default. Never commit real credentials.
-
----
-
-## Seeding Demo Data
-
-The `scripts/` folder contains two utilities for populating the database with demo data.
-
-### Step 1 — Download sample images
-
-```bash
-# Download ~2 images per celebrity into scripts/bulk_data/reported/
-uv run scripts/download_celebrity_images.py --dest reported
-
-# Or split across both folders (reported + publicly_seen)
-uv run scripts/download_celebrity_images.py --dest both
-```
-
-This uses DuckDuckGo image search — no API key needed.
-
-You can also drop your own images directly into:
-```
-scripts/bulk_data/reported/        ← missing person cases
-scripts/bulk_data/publicly_seen/   ← public sighting submissions
-```
-
-### Step 2 — Run the bulk upload
-
-```bash
-python scripts/bulk_upload.py
-```
-
-This processes every image in both folders:
-- Extracts a face mesh using MediaPipe (images with no detectable face are skipped)
-- Generates realistic metadata (names, cities, Aadhaar numbers, last-seen locations)
-- Inserts records into the SQLite database
-- Copies images to `resources/` so the app can display them
-
-By default `submitted_by` is set to `gagan` (the username in the default `login_config.yml`). If you've changed your username, pass it explicitly:
-
-```bash
-python scripts/bulk_upload.py --officer your_username
-```
-
-To reset and re-seed from scratch:
-```bash
-sqlite3 sqlite_database.db "DELETE FROM registeredcases; DELETE FROM publicsubmissions;"
-python scripts/bulk_upload.py
-```
-
----
-
-## Tech Stack
-
-- **Streamlit** — UI for both portals
-- **MediaPipe Tasks** — face mesh landmark extraction (468 points × 3D)
-- **scikit-learn KNN** — face matching
-- **SQLModel + SQLite** — data storage
-- **Folium** — interactive map
-- **OpenCV** — video frame extraction
-
----
-
-## FAQ
-
-**Q: Can I run this without an internet connection?**
-The face landmarker model (~30 MB) is downloaded once on first run and cached locally. After that, both portals work fully offline.
-
-**Q: How accurate is the face matching?**
-Accuracy depends heavily on photo quality. Front-facing, well-lit photos work best. The confidence score shown on each match reflects KNN distance — higher is a stronger match.
-
-**Q: Can I add multiple officers?**
-Yes. Add as many usernames as needed to `login_config.yml`. Each officer sees only their own registered cases; Admins see all cases.
-
-**Q: The map doesn't show a city I entered.**
-The map uses a built-in city → coordinates lookup. If a city is missing, open an issue or add it to the `CITY_COORDS` dict in `Home.py`.
-
-**Q: Where is the data stored?**
-Everything is in `sqlite_database.db` (git-ignored) in the project root. Images are stored as JPGs in `resources/` (also git-ignored). Nothing is sent to any external server.
-
-**Q: How do I reset the database?**
-```bash
-sqlite3 sqlite_database.db "DELETE FROM registeredcases; DELETE FROM publicsubmissions;"
-```
-Or simply delete `sqlite_database.db` — it will be recreated on next run.
-
-**Q: Can the public portal be hosted separately from the officer portal?**
-Yes. They are independent Streamlit apps (`Home.py` and `mobile_app.py`) and share only the SQLite database. Point both to the same database file path and they will work together.
-
----
-
-*Thanks to the [MediaPipe](https://mediapipe.dev/) team for the open-source face landmarker model.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:A855F7&height=120&section=footer" width="100%"/>
